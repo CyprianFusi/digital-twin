@@ -1,0 +1,91 @@
+# Python bytecode, caches and packaging
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+build/
+dist/
+wheels/
+*.egg-info/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Test, type check and coverage
+.pytest_cache/
+.nox/
+.tox/
+.mypy_cache/
+.pyre/
+.pytype/
+coverage.xml
+.coverage
+.coverage.*
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Common ML artifacts and data (adjust if you want to track any of these)
+data/
+datasets/
+*.csv
+*.parquet
+*.h5
+*.hdf5
+*.ckpt
+checkpoints/
+models/
+model_weights/
+*.pth
+*.pt
+*.bin
+*.onnx
+outputs/
+results/
+logs/
+mlruns/
+artifacts/
+
+# Environment and secret files
+.env
+.env.*
+*.env
+secrets/
+*.key
+
+# IDE / editor
+.vscode/
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Miscellaneous
+*.log
+*.tmp
+*.swp
+*~
+*.bak
+
+# PyInstaller, packaging, other build artifacts
+*.spec
+*.manifest
+*.egg
+*.whl
+lambda-deployment.zip
+lambda-package/

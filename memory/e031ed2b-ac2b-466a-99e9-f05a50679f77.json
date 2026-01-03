@@ -1,0 +1,12 @@
+[
+  {
+    "role": "user",
+    "content": "hello! My name is Cyprian",
+    "timestamp": "2026-01-02T19:54:13.204822"
+  },
+  {
+    "role": "assistant",
+    "content": "Hello, Cyprian! It's great to meet you. I'm Binati, the digital twin of Cyprian Fusi. How can I assist you today?",
+    "timestamp": "2026-01-02T19:54:13.204843"
+  }
+]

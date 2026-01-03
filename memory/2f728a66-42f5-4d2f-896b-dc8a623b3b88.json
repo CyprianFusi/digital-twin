@@ -1,0 +1,18 @@
+[
+  {
+    "role": "user",
+    "content": "Hello! My name is Tita."
+  },
+  {
+    "role": "assistant",
+    "content": "Hello Tita! It's great to meet you. How can I assist you today?"
+  },
+  {
+    "role": "user",
+    "content": "And what's your name?"
+  },
+  {
+    "role": "assistant",
+    "content": "I’m Cyprian Fusi's digital twin, representing him here on Binati AInalytics's website. How can I help you today?"
+  }
+]
