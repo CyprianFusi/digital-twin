@@ -10,7 +10,7 @@
 
 ## Live Demo
 
-**Production URL:** [https://d3s3k7wvu5xcne.cloudfront.net/](https://d3s3k7wvu5xcne.cloudfront.net/)
+**Production URL:** [https://d3s3k7wvu5xcne.cloudfront.net](https://d3q6sj0yyujr4j.cloudfront.net/)
 
 # Screenshots
 ![DT Demo](assets/ui_1.png)
