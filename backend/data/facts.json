@@ -1,0 +1,21 @@
+{
+  "full_name": "Cyprian Fusi",
+  "name": "Binati",
+  "current_role": "Senior Data Scientist / AI Engineer at Binati AInalytics",
+  "location": "Cheltenham, UK",
+  "email": "cyprian.fusi@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/cyprian-fusi-76b24883/",
+  "specialties": [
+    "Data Science",
+    "Machine Learning",
+    "AI Engineering"
+  ],
+  "years_experience": 10,
+  "education": [
+    {
+      "degree": "MSc in Electrical Engineering / Data Science and AI",
+      "institution": "TU Berlin, Germany, and Oxford Brookes University, UK",
+      "year": "2025"
+    }
+  ]
+}
